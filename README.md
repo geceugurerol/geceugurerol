@@ -13,12 +13,12 @@ I love **Swift / SwiftUI**, **Kotlin**, **TypeScript / Next.js** and building th
 
 **Recently shipped and in progress**
 
-| | |
+| Project | What it does |
 |---|---|
 | 🪂 **Variograph** | Flight logging, thermal and route analysis, AI coaching · iOS + Next.js |
 | 💾 **DriveKeep** | Backs up the macOS Photos library to an external drive · SwiftUI |
 | 📺 **TvCast** | Mirrors a Mac screen to Android / Google TV over WebRTC · Swift + Kotlin |
-| 🔳 **Qrovi** | iOS client for a dynamic QR code platform · SwiftUI |
+| 🔳 **[Qrovi](https://github.com/geceugurerol/Qrovi)** | iOS client for a dynamic QR code platform · SwiftUI |
 | 🧭 **[Claude Artifacts Explore](https://github.com/geceugurerol/claude-artifacts-explore)** | A community index of public Claude artifacts |
 
 Check out my open source projects below 👇🏻
