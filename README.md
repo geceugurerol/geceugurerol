@@ -7,7 +7,7 @@ I love **Swift / SwiftUI**, **Kotlin**, **TypeScript / Next.js** and building th
 
 - 🪂  [What am I building? (**Variograph**)](https://variograph.com)
 - 🏠  [What am I writing and reading? (**Website**)](https://www.geceugurerol.com)
-- 💻  [What am I doing in the open? (**GitHub**, you're already here)](https://github.com/Concers)
+- 💻  [What am I doing in the open? (**GitHub**, you're already here)](https://github.com/geceugurerol)
 - ✍🏻  [Older tutorials (**Medium**)](https://geceugur.medium.com)
 - 🏹  [My work history (**LinkedIn**)](https://www.linkedin.com/in/geceugurerol/)
 
@@ -19,6 +19,6 @@ I love **Swift / SwiftUI**, **Kotlin**, **TypeScript / Next.js** and building th
 | 💾 **DriveKeep** | Backs up the macOS Photos library to an external drive · SwiftUI |
 | 📺 **TvCast** | Mirrors a Mac screen to Android / Google TV over WebRTC · Swift + Kotlin |
 | 🔳 **Qrovi** | iOS client for a dynamic QR code platform · SwiftUI |
-| 🧭 **[Claude Artifacts Explore](https://github.com/Concers/claude-artifacts-explore)** | A community index of public Claude artifacts |
+| 🧭 **[Claude Artifacts Explore](https://github.com/geceugurerol/claude-artifacts-explore)** | A community index of public Claude artifacts |
 
 Check out my open source projects below 👇🏻
